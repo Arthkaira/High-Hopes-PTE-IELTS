@@ -1,0 +1,9 @@
+# highhopesptenielts robots.txt
+# Update these rules before publishing if your crawler policy needs custom paths.
+
+User-agent: *
+Allow: /
+Disallow: /vc-admin/
+Disallow: /vc-db/
+
+Sitemap: https://highhopesptenielts.com.au/sitemap.xml

@@ -1,0 +1,599 @@
+.vcAlyLivePage .content-wrapper {
+  background: #f5f6fa;
+}
+
+.vcAlyLiveWrap {
+  display: grid;
+  gap: 20px;
+}
+
+.vcAlyLiveHero,
+.vcAlyLiveStatCard,
+.vcAlyLivePanel,
+.vcAlyLiveStagePanel {
+  border: 1px solid #e3e8ef;
+  box-shadow: 0 2px 8px rgba(31, 42, 68, 0.05);
+}
+
+.vcAlyLiveHero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.vcAlyLiveHeroCopy {
+  min-width: 0;
+}
+
+.vcAlyLiveBackLink.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  gap: 8px;
+  margin-bottom: 14px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  border-width: 1px !important;
+  border-style: solid !important;
+  background-image: none !important;
+}
+
+.vcAlyLiveBackLink.btn:hover,
+.vcAlyLiveBackLink.btn:focus {
+  text-decoration: none;
+}
+
+.vcAlyLiveEyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vcAlyLiveOrbitBadge.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 34px;
+  border-width: 1px !important;
+  border-style: solid !important;
+  border-color: #17a2b8 !important;
+  border-radius: 4px;
+  background: #17a2b8 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.vcAlyLiveOrbitBadge.btn:hover,
+.vcAlyLiveOrbitBadge.btn:focus {
+  border-color: #138496 !important;
+  background: #138496 !important;
+  color: #ffffff !important;
+}
+
+.vcAlyLiveTitle {
+  margin: 0 0 10px;
+  color: #343a40;
+  font-size: 28px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.vcAlyLiveText {
+  max-width: 860px;
+  margin: 0;
+  color: #6c757d;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.vcAlyLiveHeroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.vcAlyLiveMetaPill,
+.vcAlyLiveStageBadge,
+.vcAlyLiveStageTip,
+.vcAlyLiveDevicePill,
+.vcAlyLiveMetricPill,
+.vcAlyLiveLocationCount {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.vcAlyLiveMetaPill {
+  border: 1px solid #e3e8ef;
+  background: #f8f9fb;
+  color: #495057;
+}
+
+.vcAlyLiveStats {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.vcAlyLiveStatCard,
+.vcAlyLivePanel,
+.vcAlyLiveStagePanel {
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.vcAlyLiveStatCard {
+  display: grid;
+  gap: 10px;
+  padding: 20px;
+}
+
+.vcAlyLiveStatLabel {
+  color: #6c757d;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vcAlyLiveStatValue {
+  color: #343a40;
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.vcAlyLiveStatValueText {
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.vcAlyLiveStatHint {
+  color: #6c757d;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.vcAlyLiveMain {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(330px, 0.95fr);
+  gap: 20px;
+}
+
+.vcAlyLiveStagePanel {
+  padding: 22px;
+}
+
+.vcAlyLivePanelHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.vcAlyLivePanelTitle {
+  margin: 0 0 5px;
+  color: #343a40;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.vcAlyLivePanelText {
+  margin: 0;
+  color: #6c757d;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.vcAlyLiveControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.vcAlyLiveControlBtn.btn,
+.vcAlyLiveGhostBtn.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 4px;
+  border-width: 1px !important;
+  border-style: solid !important;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: none !important;
+}
+
+.vcAlyLiveBackLink.btn-secondary {
+  border-color: #6c757d !important;
+  background: #6c757d !important;
+  background-image: none !important;
+  color: #ffffff !important;
+}
+
+.vcAlyLiveBackLink.btn-secondary:hover,
+.vcAlyLiveBackLink.btn-secondary:focus {
+  border-color: #5a6268 !important;
+  background: #5a6268 !important;
+  color: #ffffff !important;
+}
+
+.vcAlyLiveControlBtn.btn-info {
+  border: 1px solid #17a2b8 !important;
+  background: #17a2b8 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+}
+
+.vcAlyLiveControlBtn.btn-info:hover,
+.vcAlyLiveControlBtn.btn-info:focus {
+  border-color: #138496 !important;
+  background: #138496 !important;
+}
+
+.vcAlyLiveControlBtn.btn-warning {
+  border: 1px solid #ffc107 !important;
+  background: #ffc107 !important;
+  background-image: none !important;
+  color: #212529 !important;
+}
+
+.vcAlyLiveControlBtn.btn-warning:hover,
+.vcAlyLiveControlBtn.btn-warning:focus {
+  border-color: #e0a800 !important;
+  background: #e0a800 !important;
+  color: #212529 !important;
+}
+
+.vcAlyLiveGhostBtn.btn-danger {
+  border: 1px solid #dc3545 !important;
+  background: #dc3545 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+}
+
+.vcAlyLiveGhostBtn.btn-danger:hover,
+.vcAlyLiveGhostBtn.btn-danger:focus {
+  border-color: #c82333 !important;
+  background: #c82333 !important;
+  color: #ffffff !important;
+}
+
+.vcAlyLiveCanvasShell {
+  position: relative;
+  min-height: 620px;
+  overflow: hidden;
+  border: 1px solid #e3e8ef;
+  border-radius: 8px;
+  background: #fbfcfe;
+}
+
+.vcAlyLiveCanvas {
+  display: block;
+  width: 100%;
+  height: 620px;
+  cursor: grab;
+}
+
+.vcAlyLiveCanvas.is-dragging {
+  cursor: grabbing;
+}
+
+.vcAlyLiveCanvasOverlay {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  right: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.vcAlyLiveStageBadge {
+  border: 1px solid #bee5eb;
+  background: #f3fbfd;
+  color: #117a8b;
+}
+
+.vcAlyLiveStageTip {
+  border: 1px solid #d6dbe4;
+  background: #f8f9fb;
+  color: #6c757d;
+}
+
+.vcAlyLiveTooltip {
+  position: absolute;
+  z-index: 4;
+  min-width: 160px;
+  max-width: 240px;
+  padding: 10px 12px;
+  border: 1px solid #dce3eb;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #495057;
+  font-size: 12px;
+  box-shadow: 0 4px 12px rgba(31, 42, 68, 0.1);
+  transform: translate(12px, -50%);
+  pointer-events: none;
+}
+
+.vcAlyLiveTooltipTitle {
+  display: block;
+  margin-bottom: 4px;
+  color: #343a40;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.vcAlyLiveTooltipMeta {
+  display: block;
+  color: #6c757d;
+  line-height: 1.5;
+}
+
+.vcAlyLiveSideRail {
+  display: grid;
+  gap: 20px;
+}
+
+.vcAlyLivePanel {
+  padding: 22px;
+}
+
+.vcAlyLiveSearchWrap {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.vcAlyLiveSearchIcon {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  color: #6c757d;
+  font-size: 18px;
+}
+
+.vcAlyLiveSearchInput {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px 0 42px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #495057;
+  font-size: 14px;
+}
+
+.vcAlyLiveSearchInput::placeholder {
+  color: #6c757d;
+}
+
+.vcAlyLiveSearchInput:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+  outline: none;
+}
+
+.vcAlyLiveLocationList,
+.vcAlyLiveSessionFeed,
+.vcAlyLiveMetricList {
+  display: grid;
+  gap: 12px;
+}
+
+.vcAlyLiveLocationCard,
+.vcAlyLiveSessionCard,
+.vcAlyLiveMetricCard {
+  padding: 14px 16px;
+  border: 1px solid #edf1f5;
+  border-radius: 8px;
+  background: #f8f9fb;
+}
+
+.vcAlyLiveLocationCard {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.vcAlyLiveLocationCard:hover,
+.vcAlyLiveLocationCard:focus,
+.vcAlyLiveLocationCard.is-active {
+  border-color: #b8daff;
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.08);
+  outline: none;
+}
+
+.vcAlyLiveLocationRow,
+.vcAlyLiveSessionRow,
+.vcAlyLiveMetricRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vcAlyLiveLocationName,
+.vcAlyLiveSessionPage,
+.vcAlyLiveMetricLabel {
+  display: block;
+  color: #343a40;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.vcAlyLiveLocationMeta,
+.vcAlyLiveSessionMeta,
+.vcAlyLiveMetricMeta {
+  display: block;
+  margin-top: 4px;
+  color: #6c757d;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.vcAlyLiveLocationCount {
+  border: 1px solid #bee5eb;
+  background: #e8f7fb;
+  color: #117a8b;
+}
+
+.vcAlyLiveDevicePill,
+.vcAlyLiveMetricPill {
+  border: 1px solid #bee5eb;
+  background: #e8f7fb;
+  color: #117a8b;
+}
+
+.vcAlyLiveSessionCard {
+  position: relative;
+}
+
+.vcAlyLiveSessionCard::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  left: 16px;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #17a2b8;
+  box-shadow: 0 0 0 5px rgba(23, 162, 184, 0.12);
+}
+
+.vcAlyLiveSessionCardInner {
+  padding-left: 22px;
+}
+
+.vcAlyLiveMetricBar {
+  height: 6px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: #e9ecef;
+  overflow: hidden;
+}
+
+.vcAlyLiveMetricBar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #17a2b8;
+}
+
+.vcAlyLiveEmpty {
+  padding: 28px 0;
+  color: #6c757d;
+  font-size: 14px;
+  text-align: center;
+}
+
+.vcAlyLiveInsightGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 1600px) {
+  .vcAlyLiveStats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1300px) {
+  .vcAlyLiveMain {
+    grid-template-columns: 1fr;
+  }
+
+  .vcAlyLiveCanvasShell,
+  .vcAlyLiveCanvas {
+    min-height: 540px;
+    height: 540px;
+  }
+}
+
+@media (max-width: 991px) {
+  .vcAlyLiveHero {
+    flex-direction: column;
+  }
+
+  .vcAlyLiveInsightGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .vcAlyLiveHero,
+  .vcAlyLiveStatCard,
+  .vcAlyLivePanel,
+  .vcAlyLiveStagePanel {
+    padding: 18px;
+  }
+
+  .vcAlyLiveTitle {
+    font-size: 28px;
+  }
+
+  .vcAlyLiveStats {
+    grid-template-columns: 1fr;
+  }
+
+  .vcAlyLiveControls,
+  .vcAlyLiveHeroMeta,
+  .vcAlyLiveCanvasOverlay {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .vcAlyLiveCanvasShell,
+  .vcAlyLiveCanvas {
+    min-height: 440px;
+    height: 440px;
+  }
+}

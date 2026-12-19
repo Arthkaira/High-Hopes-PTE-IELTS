@@ -1,0 +1,45 @@
+RewriteEngine On
+
+ErrorDocument 404 /404
+
+# RewriteCond %{HTTP_HOST} ^arthkaira.com.au$ [NC]
+# RewriteRule ^(.*)$ https://unikocapital.shreeka.com/$1 [R=301,L]
+
+# RewriteRule ^index/?$ https://unikocapital.shreeka.com/ [R=301,L,NC]
+# RewriteRule ^index.php$ https://unikocapital.shreeka.com/ [R=301,L,NC]
+
+RewriteCond %{THE_REQUEST} \s(.+?)\.php[\s?] [NC]
+RewriteRule ^ %1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.+)$ $1.php [L]
+
+RewriteCond %{THE_REQUEST} \.php [NC]
+RewriteRule ^ - [F,L]
+
+# Performance Optimizations (Gzip Compression & Caching)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/x-javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType font/ttf "access plus 1 year"
+  ExpiresDefault "access plus 2 days"
+</IfModule>
+
+# Country codes must be set by the host from the trusted client IP.
+RewriteCond %{ENV:MM_COUNTRY_CODE} ^(SG|CN)$ [NC,OR]
+RewriteCond %{ENV:GEOIP_COUNTRY_CODE} ^(SG|CN)$ [NC]
+RewriteRule ^ - [F,L]
